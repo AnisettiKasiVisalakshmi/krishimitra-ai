@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KrishiMitra AI</title>
+
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🌾 KrishiMitra AI</h1>
+<p>AI Agricultural Intelligence Platform</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>🌱 Crop Recommendation</h2>
+
+<input id="district" placeholder="District">
+
+<input id="soil" placeholder="Soil Type">
+
+<select id="water">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+
+<button onclick="getCropRecommendation()">
+Get Recommendation
+</button>
+
+<div id="cropResult"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>☁ Weather Advisory</h2>
+
+<button onclick="getWeatherAlert()">
+Get Advisory
+</button>
+
+<div id="weatherResult"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>📷 Crop Disease Detection</h2>
+
+<input type="file" id="imageFile">
+
+<button onclick="detectDisease()">
+Analyze Image
+</button>
+
+<div id="diseaseResult"></div>
+
+</div>
+
+
+<div class="card">
+
+<h2>🤖 Ask Krishi AI</h2>
+
+<textarea id="question"
+placeholder="Ask farming question">
+</textarea>
+
+<button onclick="askAI()">
+Ask AI
+</button>
+
+<div id="chatResult"></div>
+
+</div>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
